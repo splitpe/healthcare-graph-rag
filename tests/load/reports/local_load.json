@@ -1,0 +1,32 @@
+{
+  "tool": "py_load_test (k6-equivalent stages, local)",
+  "peak_vus": 200,
+  "chaos": false,
+  "requests": 2660,
+  "status_codes": {
+    "200": 2660
+  },
+  "error_rate_pct": 0.0,
+  "p50_ms": 1054.1,
+  "p95_ms": 6363.8,
+  "p99_ms": 9835.0,
+  "sre_states_seen_in_responses": {
+    "NORMAL": 2660
+  },
+  "sre_transitions": [],
+  "cache": {
+    "hits": 343,
+    "misses": 323,
+    "hit_ratio": 0.515,
+    "backend": "fakeredis"
+  },
+  "tokens": {
+    "queries": 666,
+    "baseline_tokens": 3631736,
+    "optimized_tokens": 580881,
+    "tokens_saved_by_cache": 1889637,
+    "reduction_pct": 84.01
+  },
+  "p95_target_met": false,
+  "error_target_met": true
+}

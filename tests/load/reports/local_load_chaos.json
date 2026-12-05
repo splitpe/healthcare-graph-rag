@@ -1,0 +1,73 @@
+{
+  "tool": "py_load_test (k6-equivalent stages, local)",
+  "peak_vus": 200,
+  "chaos": true,
+  "requests": 2268,
+  "status_codes": {
+    "200": 2268
+  },
+  "error_rate_pct": 0.0,
+  "p50_ms": 2136.5,
+  "p95_ms": 5145.6,
+  "p99_ms": 7119.2,
+  "sre_states_seen_in_responses": {
+    "NORMAL": 693,
+    "DEGRADED": 1101,
+    "OPEN": 474
+  },
+  "sre_transitions": [
+    {
+      "incident_id": "INC-20261205-111255-c5fe",
+      "ts": 1796469175.550722,
+      "hospital_tenant_id": "hospital-001",
+      "from": "NORMAL",
+      "to": "DEGRADED",
+      "metrics": {
+        "p95_ms": 2025.5,
+        "error_rate": 0.0,
+        "inflight": 98,
+        "n429": 0,
+        "ru_throttles": 0,
+        "mcp_timeouts": 0
+      },
+      "actions": [
+        "throttle max_hops to 1",
+        "route synthesis to fallback model"
+      ]
+    },
+    {
+      "incident_id": "INC-20261205-111315-2518",
+      "ts": 1796469195.4774456,
+      "hospital_tenant_id": "hospital-001",
+      "from": "DEGRADED",
+      "to": "OPEN",
+      "metrics": {
+        "p95_ms": 4028.9,
+        "error_rate": 0.0,
+        "inflight": 187,
+        "n429": 0,
+        "ru_throttles": 0,
+        "mcp_timeouts": 0
+      },
+      "actions": [
+        "circuit breaker OPEN: serve grounded retrieval-only responses",
+        "max_hops=1"
+      ]
+    }
+  ],
+  "cache": {
+    "hits": 1244,
+    "misses": 1024,
+    "hit_ratio": 0.5485,
+    "backend": "fakeredis"
+  },
+  "tokens": {
+    "queries": 2068,
+    "baseline_tokens": 8955909,
+    "optimized_tokens": 1016344,
+    "tokens_saved_by_cache": 6478643,
+    "reduction_pct": 88.65
+  },
+  "p95_target_met": false,
+  "error_target_met": true
+}

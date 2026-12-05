@@ -1,0 +1,631 @@
+{
+ "nodes": [
+  {
+   "module": "src",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.agents",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.agents.observability",
+   "symbols": [
+    "Observability"
+   ],
+   "lines": 92
+  },
+  {
+   "module": "src.agents.rca",
+   "symbols": [
+    "RCAState",
+    "_mean",
+    "collect",
+    "correlate",
+    "diagnose",
+    "render",
+    "_build",
+    "run_rca",
+    "trigger"
+   ],
+   "lines": 179
+  },
+  {
+   "module": "src.agents.red_team",
+   "symbols": [
+    "GuardResult",
+    "_decoded_variants",
+    "_squash",
+    "inspect",
+    "output_leaks"
+   ],
+   "lines": 105
+  },
+  {
+   "module": "src.agents.sre",
+   "symbols": [
+    "Chaos",
+    "Gate",
+    "SREAgent"
+   ],
+   "lines": 202
+  },
+  {
+   "module": "src.api",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.api.main",
+   "symbols": [
+    "lifespan",
+    "QueryIn",
+    "health",
+    "query",
+    "graph",
+    "dag",
+    "metrics",
+    "sre_status",
+    "incidents",
+    "rca_reports",
+    "config",
+    "ChaosIn",
+    "chaos",
+    "reset",
+    "redteam"
+   ],
+   "lines": 121
+  },
+  {
+   "module": "src.config",
+   "symbols": [
+    "Settings"
+   ],
+   "lines": 55
+  },
+  {
+   "module": "src.graph",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.graph.costar",
+   "symbols": [
+    "build_system_prompt"
+   ],
+   "lines": 15
+  },
+  {
+   "module": "src.graph.nodes",
+   "symbols": [
+    "State",
+    "_stage",
+    "guard",
+    "cache_lookup",
+    "retrieve",
+    "extractive_answer",
+    "synthesize",
+    "verify",
+    "after_verify",
+    "finalize",
+    "serve_cached",
+    "telemetry"
+   ],
+   "lines": 194
+  },
+  {
+   "module": "src.graph.workflow",
+   "symbols": [
+    "build",
+    "run_query"
+   ],
+   "lines": 38
+  },
+  {
+   "module": "src.index",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.index.graph",
+   "symbols": [
+    "ScoredEdge",
+    "PropertyGraph"
+   ],
+   "lines": 166
+  },
+  {
+   "module": "src.index.hybrid",
+   "symbols": [
+    "rrf",
+    "Retrieval",
+    "KnowledgeBase"
+   ],
+   "lines": 87
+  },
+  {
+   "module": "src.index.store",
+   "symbols": [
+    "LocalStore",
+    "AzureStore",
+    "get_store"
+   ],
+   "lines": 128
+  },
+  {
+   "module": "src.index.vector",
+   "symbols": [
+    "VectorIndex"
+   ],
+   "lines": 38
+  },
+  {
+   "module": "src.ingestion",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.ingestion.chunking",
+   "symbols": [
+    "Chunk",
+    "_sections",
+    "_blocks",
+    "_window",
+    "chunk_document"
+   ],
+   "lines": 115
+  },
+  {
+   "module": "src.ingestion.embeddings",
+   "symbols": [
+    "HashEmbedder",
+    "BGEEmbedder",
+    "get_embedder"
+   ],
+   "lines": 60
+  },
+  {
+   "module": "src.ingestion.entities",
+   "symbols": [
+    "Entity",
+    "_d",
+    "_c",
+    "Mention",
+    "EntityResolver"
+   ],
+   "lines": 138
+  },
+  {
+   "module": "src.ingestion.extract",
+   "symbols": [
+    "Triple",
+    "rule_extract",
+    "llm_extract",
+    "extract_triples"
+   ],
+   "lines": 120
+  },
+  {
+   "module": "src.ingestion.loader",
+   "symbols": [
+    "Document",
+    "_pdf",
+    "_docx",
+    "_fhir",
+    "parse_bytes",
+    "load_local",
+    "load_blob",
+    "load_documents"
+   ],
+   "lines": 106
+  },
+  {
+   "module": "src.ingestion.pipeline",
+   "symbols": [
+    "_community_summary",
+    "_build_indexes",
+    "_make_indexes",
+    "ingest",
+    "get_kb"
+   ],
+   "lines": 85
+  },
+  {
+   "module": "src.ingestion.tokenizer",
+   "symbols": [
+    "_enc",
+    "encode",
+    "decode",
+    "count_tokens",
+    "uses_bpe"
+   ],
+   "lines": 33
+  },
+  {
+   "module": "src.mcp_servers",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.mcp_servers.azure_cosmos_graph",
+   "symbols": [
+    "_kb",
+    "_edge_json",
+    "traverse_subgraph",
+    "get_neighbors",
+    "run_cypher"
+   ],
+   "lines": 60
+  },
+  {
+   "module": "src.mcp_servers.client",
+   "symbols": [
+    "MCPHub",
+    "_parse"
+   ],
+   "lines": 85
+  },
+  {
+   "module": "src.mcp_servers.clinical_terminology",
+   "symbols": [
+    "lookup_code",
+    "normalize_entities"
+   ],
+   "lines": 39
+  },
+  {
+   "module": "src.mcp_servers.telemetry_store",
+   "symbols": [
+    "query_metrics",
+    "query_incidents",
+    "latency_summary"
+   ],
+   "lines": 39
+  },
+  {
+   "module": "src.optimization",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.optimization.cache",
+   "symbols": [
+    "_redis",
+    "SemanticCache",
+    "get_cache"
+   ],
+   "lines": 107
+  },
+  {
+   "module": "src.optimization.pruning",
+   "symbols": [
+    "build_context",
+    "build_baseline_context",
+    "token_report"
+   ],
+   "lines": 43
+  },
+  {
+   "module": "src.optimization.token_metrics",
+   "symbols": [
+    "TokenLedger"
+   ],
+   "lines": 32
+  },
+  {
+   "module": "src.tools",
+   "symbols": [],
+   "lines": 0
+  },
+  {
+   "module": "src.tools.clinical",
+   "symbols": [
+    "phi_redaction_scrubber",
+    "verify_claim",
+    "citation_verifier"
+   ],
+   "lines": 51
+  },
+  {
+   "module": "src.tools.phi",
+   "symbols": [
+    "normalize",
+    "detect",
+    "redact"
+   ],
+   "lines": 45
+  }
+ ],
+ "edges": [
+  [
+   "src.agents.observability",
+   "src.agents.sre"
+  ],
+  [
+   "src.agents.observability",
+   "src.config"
+  ],
+  [
+   "src.agents.observability",
+   "src.index.store"
+  ],
+  [
+   "src.agents.observability",
+   "src.optimization.cache"
+  ],
+  [
+   "src.agents.observability",
+   "src.optimization.token_metrics"
+  ],
+  [
+   "src.agents.rca",
+   "src.agents.observability"
+  ],
+  [
+   "src.agents.rca",
+   "src.agents.sre"
+  ],
+  [
+   "src.agents.rca",
+   "src.config"
+  ],
+  [
+   "src.agents.red_team",
+   "src.tools"
+  ],
+  [
+   "src.agents.sre",
+   "src.config"
+  ],
+  [
+   "src.agents.sre",
+   "src.index.store"
+  ],
+  [
+   "src.api.main",
+   "src.agents"
+  ],
+  [
+   "src.api.main",
+   "src.agents.observability"
+  ],
+  [
+   "src.api.main",
+   "src.agents.sre"
+  ],
+  [
+   "src.api.main",
+   "src.config"
+  ],
+  [
+   "src.api.main",
+   "src.graph.workflow"
+  ],
+  [
+   "src.api.main",
+   "src.index.store"
+  ],
+  [
+   "src.api.main",
+   "src.ingestion.pipeline"
+  ],
+  [
+   "src.api.main",
+   "src.mcp_servers.client"
+  ],
+  [
+   "src.api.main",
+   "src.optimization.cache"
+  ],
+  [
+   "src.graph.nodes",
+   "src.agents.observability"
+  ],
+  [
+   "src.graph.nodes",
+   "src.agents.red_team"
+  ],
+  [
+   "src.graph.nodes",
+   "src.agents.sre"
+  ],
+  [
+   "src.graph.nodes",
+   "src.config"
+  ],
+  [
+   "src.graph.nodes",
+   "src.graph.costar"
+  ],
+  [
+   "src.graph.nodes",
+   "src.ingestion.pipeline"
+  ],
+  [
+   "src.graph.nodes",
+   "src.mcp_servers.client"
+  ],
+  [
+   "src.graph.nodes",
+   "src.optimization"
+  ],
+  [
+   "src.graph.nodes",
+   "src.optimization.cache"
+  ],
+  [
+   "src.graph.nodes",
+   "src.optimization.token_metrics"
+  ],
+  [
+   "src.graph.nodes",
+   "src.tools"
+  ],
+  [
+   "src.graph.nodes",
+   "src.tools.clinical"
+  ],
+  [
+   "src.graph.workflow",
+   "src.config"
+  ],
+  [
+   "src.graph.workflow",
+   "src.graph"
+  ],
+  [
+   "src.graph.workflow",
+   "src.graph.nodes"
+  ],
+  [
+   "src.index.graph",
+   "src.ingestion.entities"
+  ],
+  [
+   "src.index.graph",
+   "src.ingestion.extract"
+  ],
+  [
+   "src.index.hybrid",
+   "src.config"
+  ],
+  [
+   "src.index.hybrid",
+   "src.index.graph"
+  ],
+  [
+   "src.index.hybrid",
+   "src.index.vector"
+  ],
+  [
+   "src.index.hybrid",
+   "src.ingestion.chunking"
+  ],
+  [
+   "src.index.hybrid",
+   "src.ingestion.embeddings"
+  ],
+  [
+   "src.index.hybrid",
+   "src.ingestion.entities"
+  ],
+  [
+   "src.index.store",
+   "src.config"
+  ],
+  [
+   "src.ingestion.chunking",
+   "src.config"
+  ],
+  [
+   "src.ingestion.chunking",
+   "src.ingestion"
+  ],
+  [
+   "src.ingestion.chunking",
+   "src.ingestion.entities"
+  ],
+  [
+   "src.ingestion.chunking",
+   "src.ingestion.loader"
+  ],
+  [
+   "src.ingestion.embeddings",
+   "src.config"
+  ],
+  [
+   "src.ingestion.extract",
+   "src.config"
+  ],
+  [
+   "src.ingestion.extract",
+   "src.ingestion.chunking"
+  ],
+  [
+   "src.ingestion.extract",
+   "src.ingestion.entities"
+  ],
+  [
+   "src.ingestion.loader",
+   "src.config"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.config"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.index.graph"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.index.hybrid"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.index.store"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.index.vector"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.ingestion.chunking"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.ingestion.embeddings"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.ingestion.entities"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.ingestion.extract"
+  ],
+  [
+   "src.ingestion.pipeline",
+   "src.ingestion.loader"
+  ],
+  [
+   "src.mcp_servers.azure_cosmos_graph",
+   "src.config"
+  ],
+  [
+   "src.mcp_servers.azure_cosmos_graph",
+   "src.ingestion.pipeline"
+  ],
+  [
+   "src.mcp_servers.client",
+   "src.mcp_servers"
+  ],
+  [
+   "src.mcp_servers.clinical_terminology",
+   "src.ingestion.entities"
+  ],
+  [
+   "src.mcp_servers.telemetry_store",
+   "src.index.store"
+  ],
+  [
+   "src.optimization.cache",
+   "src.config"
+  ],
+  [
+   "src.optimization.pruning",
+   "src.index.hybrid"
+  ],
+  [
+   "src.optimization.pruning",
+   "src.ingestion"
+  ],
+  [
+   "src.tools.clinical",
+   "src.tools"
+  ]
+ ]
+}

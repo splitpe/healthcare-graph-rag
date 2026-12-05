@@ -1,0 +1,13 @@
+{
+  "resourceType": "Bundle",
+  "id": "fhir-formulary-005",
+  "entry": [
+    {"resource": {"resourceType": "MedicationKnowledge", "id": "mk-spiro", "code": {"text": "Spironolactone (Aldactone)"},
+      "contraindication": [{"display": "hyperkalemia"}],
+      "monograph": [{"text": "Spironolactone is indicated for heart failure. Spironolactone is contraindicated with hyperkalemia."}]}},
+    {"resource": {"resourceType": "MedicationKnowledge", "id": "mk-digoxin", "code": {"text": "Digoxin (Lanoxin)"},
+      "monograph": [{"text": "Digoxin is indicated for heart failure. Digoxin is indicated for atrial fibrillation. Amiodarone increases the risk of digoxin toxicity."}]}},
+    {"resource": {"resourceType": "Coverage", "id": "cov-1", "payor": [{"display": "Payer policy"}],
+      "class": [{"value": "Spironolactone is governed by policy PA-HF-06. Policy PA-HF-06 requires ejection fraction documentation."}]}}
+  ]
+}
